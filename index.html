@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>DEALER ADS — реклама в Telegram для бізнесу</title>
+<meta content="DEALER ADS — рекламна агенція з просування бізнесу через Telegram-канали." name="description"/>
+<meta content="dark" name="color-scheme"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#101014;--bg2:#18181D;--o:#FF6B00;--o2:#FF9A3D;--t:#fff;--m:#A1A1AA;--l:#F5F5F5;--bd:rgba(255,255,255,.09);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--t);font:400 16px/1.6 Manrope,Inter,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:rgba(16,16,20,.85);z-index:60}
+a{color:inherit;text-decoration:none}em{font-style:normal;color:var(--o)}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.02em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:96px 0;position:relative}
+h2{font-size:clamp(28px,4.4vw,52px);font-weight:800;text-transform:uppercase;max-width:880px}
+.sub{color:var(--m);max-width:620px;margin:16px 0 40px;font-size:18px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:800;background:var(--o);color:#fff;border:0;cursor:pointer;font:inherit;font-weight:800;transition:.25s;box-shadow:0 0 0 rgba(255,107,0,0)}
+.btn:hover,.btn:focus-visible{box-shadow:0 0 34px rgba(255,107,0,.55);transform:translateY(-2px)}
+.btn i{font-style:normal;transition:transform .25s}.btn:hover i{transform:translateX(6px)}
+.btn.g{background:transparent;border:1px solid var(--bd);box-shadow:none}.btn.g:hover{border-color:var(--o);box-shadow:none}
+:focus-visible{outline:2px solid var(--o2);outline-offset:3px}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:70;padding:calc(14px + env(safe-area-inset-top,0px)) 0 14px;transition:.3s}
+nav.s{background:rgba(16,16,20,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--bd)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:800;font-size:20px;letter-spacing:.04em}.logo b{color:var(--o)}
+.links{display:flex;gap:28px;font-weight:600;font-size:15px;color:#d4d4d8}.links a:hover{color:var(--o2)}
+.rt{display:flex;align-items:center;gap:14px}
+.lang{display:flex;border:1px solid var(--bd);border-radius:999px;padding:3px}
+.lang button{background:none;border:0;color:var(--m);font:700 13px Manrope,sans-serif;padding:6px 12px;border-radius:999px;cursor:pointer}
+.lang button.on{background:var(--o);color:#fff}
+.rt .btn{padding:11px 20px;font-size:14px}
+.bg{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--bd);background:none;cursor:pointer;position:relative}
+.bg span,.bg::before,.bg::after{content:"";position:absolute;left:11px;right:11px;height:2px;background:#fff;transition:.25s}
+.bg::before{top:14px}.bg span{top:20px}.bg::after{top:26px}
+.bg.x::before{top:20px;transform:rotate(45deg)}.bg.x::after{top:20px;transform:rotate(-45deg)}.bg.x span{opacity:0}
+#menu{position:fixed;inset:0;z-index:65;background:rgba(16,16,20,.97);display:flex;flex-direction:column;justify-content:center;gap:22px;padding:90px 28px 40px;font-size:28px;font-weight:800;opacity:0;pointer-events:none;transition:.3s}
+#menu.open{opacity:1;pointer-events:auto}#menu .btn{font-size:16px;align-self:flex-start}
+@media(max-width:900px){.links,.rt .btn{display:none}.bg{display:block}}
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:center;padding:120px 0 80px;overflow:hidden;background:radial-gradient(60% 50% at 75% 45%,rgba(255,107,0,.16),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(34px,5.6vw,72px);font-weight:800}
+.hero p{color:var(--m);font-size:18px;max-width:540px;margin:22px 0 32px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.vis{position:relative;height:520px;--mx:0;--my:0}
+.glow{position:absolute;inset:12% 8%;background:radial-gradient(circle,rgba(255,107,0,.45),transparent 65%);filter:blur(30px)}
+.phone{position:absolute;left:50%;top:50%;width:230px;height:440px;margin:-220px 0 0 -115px;border-radius:36px;background:var(--bg2);border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(255,107,0,.2);transform:rotate(-6deg) translate(calc(var(--mx)*8px),calc(var(--my)*8px));padding:14px;overflow:hidden}
+.ph{display:flex;gap:8px;align-items:center;font-size:12px;font-weight:700;padding-bottom:10px;border-bottom:1px solid var(--bd)}
+.av{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--o),var(--o2))}
+.bub{margin-top:10px;background:#24242b;border-radius:14px 14px 14px 4px;padding:10px;font-size:11px;color:#d4d4d8}
+.bub.ad{border:1px solid rgba(255,107,0,.6);background:rgba(255,107,0,.08)}
+.bub .ln{height:6px;border-radius:3px;background:#3a3a44;margin:6px 0}.bub .ln.o{background:var(--o);width:50%}
+.fc{position:absolute;background:rgba(24,24,29,.92);border:1px solid var(--bd);border-radius:18px;padding:14px;font-size:12px;font-weight:700;backdrop-filter:blur(8px);animation:fl 6s ease-in-out infinite}
+.fc small{display:block;color:var(--m);font-weight:600;font-size:10px;margin-top:6px}
+.f1{left:0;top:40px;transform:translate(calc(var(--mx)*-22px),calc(var(--my)*-14px))}
+.f2{right:0;top:120px;animation-delay:-2s;transform:translate(calc(var(--mx)*26px),calc(var(--my)*16px))}
+.f3{left:14px;bottom:50px;animation-delay:-4s;transform:translate(calc(var(--mx)*-14px),calc(var(--my)*20px))}
+.bars{display:flex;gap:4px;align-items:flex-end;height:36px;margin-top:8px}.bars i{width:9px;border-radius:3px;background:linear-gradient(var(--o2),var(--o))}
+@keyframes fl{50%{margin-top:-12px}}
+.flow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.flow path{fill:none;stroke:var(--o);stroke-width:1.6;stroke-dasharray:6 8;opacity:.7;animation:dash 2.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-56}}
+.scr{position:absolute;bottom:22px;left:50%;width:22px;height:36px;margin-left:-11px;border:2px solid var(--m);border-radius:12px}
+.scr::after{content:"";position:absolute;left:8px;top:6px;width:2px;height:6px;background:var(--o);animation:sc 1.6s infinite}
+@keyframes sc{60%{transform:translateY(10px);opacity:0}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.vis{height:420px;order:-1;margin-top:10px}.hero{padding-top:100px}.scr{display:none}}
+/* cards */
+.grid{display:grid;gap:16px}.g4{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--bg2);border:1px solid var(--bd);border-radius:24px;padding:26px;position:relative;transition:.3s;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,var(--o),transparent 60%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:.3s;pointer-events:none}
+.card:hover::before{opacity:1}.card:hover{transform:translateY(-4px)}
+.card h3{font-size:21px;margin:14px 0 8px}.card p{margin:0;color:var(--m);font-size:15px}
+.sc{height:70px;border-radius:14px;background:var(--bg);border:1px solid var(--bd);display:flex;align-items:center;justify-content:center;gap:6px;padding:10px;color:var(--o2);font-weight:800;font-size:13px}
+.sc.a i{width:30px;height:30px;border-radius:50%;background:var(--o)}.sc.a i:nth-child(2){background:var(--o2);opacity:.7}.sc.a i:nth-child(3){background:#3a3a44}
+.sc.b b{padding:8px 12px;border-radius:10px;background:rgba(255,107,0,.15)}
+.sc.c i{width:34px;height:48px;border-radius:8px;border:1px solid var(--bd);background:#24242b}.sc.c i:nth-child(2){border-color:var(--o)}
+.sc.d{align-items:flex-end}.sc.d i{width:14px;background:var(--o);border-radius:4px 4px 0 0}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.bento .card:nth-child(1){grid-column:span 4}.bento .card:nth-child(2){grid-column:span 2}
+.bento .card:nth-child(3){grid-column:span 2}.bento .card:nth-child(4){grid-column:span 2}.bento .card:nth-child(5){grid-column:span 2;background:linear-gradient(135deg,#2a1708,var(--bg2))}
+.bento .n{font-size:13px;color:var(--o);font-weight:800}
+@media(max-width:800px){.bento{grid-template-columns:1fr}.bento .card{grid-column:auto!important}}
+.who .card{cursor:default}.who .card p{max-height:0;opacity:0;transition:.4s}.who .card:hover p,.who .card:focus-within p,.who .card.t p{max-height:120px;opacity:1}
+.who .card:hover{transform:scale(1.03);border-color:var(--o)}.who h3{display:flex;justify-content:space-between;gap:10px}.who h3::after{content:"+";color:var(--o)}
+/* timeline */
+.tl{position:relative;padding-left:56px;max-width:760px}
+.tl::before{content:"";position:absolute;left:19px;top:6px;bottom:6px;width:2px;background:var(--bd)}
+.fill{position:absolute;left:19px;top:6px;width:2px;height:0;background:linear-gradient(var(--o2),var(--o));box-shadow:0 0 14px var(--o)}
+.st{position:relative;margin-bottom:36px}.st b{position:absolute;left:-56px;top:0;width:40px;height:40px;border-radius:50%;background:var(--bg);border:2px solid var(--bd);display:grid;place-items:center;font-size:13px;color:var(--m);transition:.4s}
+.st.on b{border-color:var(--o);color:var(--o)}.st h3{font-size:22px}.st p{color:var(--m);margin:6px 0 0}
+/* light */
+.light{background:var(--l);color:#101014}.light .sub{color:#52525b}.light em{color:var(--o)}
+.meet .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.zoom{background:#101014;color:#fff;border-radius:28px;padding:22px;box-shadow:0 30px 60px rgba(0,0,0,.2)}
+.zoom .row{display:flex;gap:8px;margin-bottom:10px}.zoom .row i{width:9px;height:9px;border-radius:50%;background:#3a3a44}.zoom .row i:first-child{background:var(--o)}
+.zoom .tile{height:90px;border-radius:14px;background:var(--bg2);margin-bottom:10px;position:relative;overflow:hidden}
+.zoom .tile::after{content:"";position:absolute;left:14px;right:40%;bottom:14px;height:34px;border-radius:6px;background:linear-gradient(90deg,var(--o),transparent);opacity:.5}
+@media(max-width:800px){.meet .wrap{grid-template-columns:1fr}}
+/* calc */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 26px}
+.chip{padding:11px 18px;border-radius:999px;border:1px solid var(--bd);background:var(--bg2);color:#fff;font:600 14px Manrope,sans-serif;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--o)}.chip.on{background:var(--o);border-color:var(--o)}
+.lab{font-weight:800;color:var(--o2);font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+#res{display:none;background:linear-gradient(135deg,#2a1708,var(--bg2));border:1px solid rgba(255,107,0,.5);border-radius:24px;padding:26px;margin-top:10px}
+#res.show{display:block;animation:up .5s}
+#res ul{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:8px}#res li span{color:var(--m)}
+/* adv / faq */
+.adv .card{padding-top:20px}.adv .big{font-size:54px;font-weight:800;color:transparent;-webkit-text-stroke:1.5px var(--o);line-height:1}
+.q{border-bottom:1px solid var(--bd)}.q button{all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-weight:800;font-size:19px;cursor:pointer}
+.q button::after{content:"+";color:var(--o);font-size:26px;transition:.3s}.q.open button::after{transform:rotate(45deg)}
+.q .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}.q.open .a{grid-template-rows:1fr}
+.q .a div{overflow:hidden;color:var(--m)}.q .a div p{margin:0 0 22px;max-width:720px}
+/* final */
+.fin{background:var(--o);color:#101014;text-align:left;overflow:hidden}
+.fin h2{font-size:clamp(30px,5.4vw,68px);max-width:1000px}.fin p{font-size:20px;max-width:620px;margin:20px 0 34px;font-weight:600}
+.fin .btn{background:#101014;font-size:18px;padding:20px 34px}.fin .btn:hover{box-shadow:0 0 40px rgba(0,0,0,.4)}
+.fin .btn i{font-size:24px}
+footer{padding:50px 0 40px;border-top:1px solid var(--bd)}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}.ft p{color:var(--m);margin:8px 0}.ft a:hover{color:var(--o2)}.ft div>a{display:block;margin:6px 0;color:#d4d4d8}
+details{margin-top:24px;color:var(--m);font-size:14px}summary{cursor:pointer;color:#d4d4d8}
+.cp{margin-top:20px;color:var(--m);font-size:13px}
+@media(max-width:700px){.ft{grid-template-columns:1fr}section{padding:70px 0}}
+/* motion */
+.r{opacity:0;transform:translateY(28px);transition:.8s cubic-bezier(.2,.7,.2,1)}.r.in{opacity:1;transform:none}
+.in .card,.in .q,.in .st{animation:up .6s both;animation-delay:calc(var(--i,0)*70ms)}
+@keyframes up{from{opacity:0;transform:translateY(20px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.r{opacity:1;transform:none}}
+
+/* Mobile-first refinements */
+html,body{max-width:100%;overflow-x:clip}
+button,a{-webkit-tap-highlight-color:transparent}
+@media(max-width:900px){
+ nav .wrap{gap:10px}.rt{gap:9px}
+ .hero{min-height:auto;padding:calc(105px + env(safe-area-inset-top,0px)) 0 70px}
+ .hero .wrap{display:flex;flex-direction:column;gap:20px;align-items:stretch}
+ .hero .wrap>div:first-child{order:0}.hero .vis{order:1}
+ .hero h1{font-size:clamp(33px,7vw,56px);overflow-wrap:break-word}
+ .hero p{font-size:16px;margin:18px 0 26px}
+ .vis{width:100%;max-width:490px;height:390px;margin:0 auto;transform:scale(.87);transform-origin:center center}
+ .scr{display:none}
+ #menu{overflow-y:auto;overscroll-behavior:contain}
+ #menu a:not(.btn){display:block;max-width:100%;font-size:clamp(21px,5vw,28px)}
+}
+@media(max-width:480px){
+ .wrap{padding:0 18px}section{padding:58px 0}
+ .logo{font-size:17px;white-space:nowrap}.lang button{padding:6px 9px}
+ .hero{padding-bottom:30px}.hero h1{font-size:clamp(30px,8.4vw,42px);line-height:1.09}
+ .cta{gap:10px}.cta .btn{width:100%;justify-content:center;text-align:center}
+ .vis{height:305px;max-width:350px;transform:scale(.65);width:500px;left:50%;margin-left:-250px;margin-top:-30px;margin-bottom:-40px;flex:none}
+ .card{padding:20px;border-radius:18px}.g4{grid-template-columns:minmax(0,1fr)}
+ h2{font-size:clamp(27px,7.2vw,38px);overflow-wrap:break-word}.sub{font-size:16px}
+ .meet .wrap{gap:24px}.zoom{padding:15px}
+ .fin p{font-size:17px}.fin .btn{font-size:16px;padding:16px 23px}
+ .chip{padding:10px 13px;font-size:13px}.q button{font-size:16px}
+ .ft{gap:20px}.tl{padding-left:48px}.st b{left:-48px}
+}
+@media(hover:none){.who .card p{max-height:none;opacity:1}.who .card:hover{transform:none}.card:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.vis{transition:none}}
+</style>
+<style>
+/* Content remains visible when JavaScript is disabled by an iOS file preview. */
+.r{opacity:1!important;transform:none!important}
+@media(max-width:480px){.hero .vis{width:100%;left:auto;margin-left:auto;max-width:350px;transform:scale(.75);transform-origin:top center;height:340px;margin-top:0;margin-bottom:-45px}.hero{padding-top:115px}.hero .wrap{gap:8px}.phone{max-width:230px}}
+@media(max-width:600px){nav .wrap{gap:8px;padding-left:16px;padding-right:16px}.logo{font-size:18px;white-space:nowrap}.rt{gap:8px}.lang button{padding:6px 9px}.hero .wrap{display:flex;flex-direction:column;align-items:stretch}.hero .vis{order:2;position:relative;margin:12px auto -15px;left:auto;width:320px;max-width:100%;height:310px;transform:scale(.7);transform-origin:top center}.hero{min-height:auto;padding:115px 0 55px}.hero h1{overflow-wrap:anywhere}.hero p{font-size:16px}.hero .cta{justify-content:stretch}.hero .cta a{min-height:48px}.scr{display:none}#menu{overflow-y:auto;font-size:22px;gap:18px}section{padding:64px 0}}
+@media(max-width:360px){.logo{font-size:16px}.lang button{padding:5px 7px}.bg{width:38px;height:38px}}
+</style></head>
+<body>
+<nav id="nav"><div class="wrap">
+<a aria-label="DEALER ADS" class="logo" href="#top">DEALER <b>ADS</b></a>
+<div class="links" id="lk"><a href="#why">Про нас</a><a href="#serv">Послуги</a><a href="#proc">Як працюємо</a><a href="#meet">Консультація</a><a href="#contact">Контакти</a></div>
+<div class="rt"><div aria-label="Language" class="lang" role="group"><button class="on" data-l="uk">UA</button><button data-l="ru">RU</button></div>
+<a class="btn tg" data-i="cta" href="https://t.me/Dealer_ads" rel="noopener" target="_blank">Обговорити проєкт</a>
+<button aria-expanded="false" aria-label="Menu" class="bg" id="bg"><span></span></button></div></div></nav>
+<div aria-hidden="true" id="menu"><a href="#why">Про нас</a><a href="#serv">Послуги</a><a href="#proc">Як працюємо</a><a href="#meet">Консультація</a><a href="#contact">Контакти</a><a class="btn tg" href="https://t.me/Dealer_ads" rel="noopener" target="_blank">Обговорити проєкт</a></div>
+<header class="hero" id="top"><div class="wrap">
+<div><h1 data-i="h1">ПЕРЕТВОРЮЄМО <em>TELEGRAM</em>-ТРАФІК НА РЕАЛЬНИХ <em>КЛІЄНТІВ</em></h1><p data-i="hs">DEALER ADS — рекламна агенція, яка допомагає бізнесам, експертам та онлайн-проєктам залучати нових покупців через ефективну рекламу в Telegram-каналах.</p>
+<div class="cta"><a class="btn tg" href="https://t.me/Dealer_ads" rel="noopener" target="_blank"><span data-i="b1">Залучити клієнтів</span><i>→</i></a><a class="btn g" data-i="b2" href="#proc">Як ми працюємо</a></div></div>
+<div aria-hidden="true" class="vis" id="vis"><div class="glow"></div>
+<svg class="flow" viewbox="0 0 500 520"><path d="M90 90C150 150 170 200 230 250"></path><path d="M420 170C360 200 330 230 290 260"></path><path d="M110 450C170 400 200 340 235 300"></path></svg>
+<div class="phone"><div class="ph"><span class="av"></span>@channel</div>
+<div class="bub"><div class="ln"></div><div class="ln" style="width:70%"></div></div>
+<div class="bub ad"><div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln o"></div></div>
+<div class="bub"><div class="ln" style="width:60%"></div></div></div>
+<div class="fc f1">@channel<div class="bars"><i style="height:30%"></i><i style="height:50%"></i><i style="height:42%"></i><i style="height:75%"></i><i style="height:100%"></i></div><small data-i="ill">Ілюстрація</small></div>
+<div class="fc f2">CTR ↗<svg height="34" viewbox="0 0 90 34" width="90"><path d="M2 30 20 20 38 24 58 10 88 3" fill="none" stroke="#FF9A3D" stroke-linecap="round" stroke-width="3"></path></svg><small data-i="ill">Ілюстрація</small></div>
+<div class="fc f3">👤 → ✔<small data-i="ill">Ілюстрація</small></div></div>
+<div class="scr"></div></div></header>
+<section id="why"><div class="wrap r"><h2 data-i="wt">ВАШІ МАЙБУТНІ КЛІЄНТИ ВЖЕ В <em>TELEGRAM</em></h2><p class="sub" data-i="ws">Ми допомагаємо вашому бізнесу з’явитися там, де люди щодня читають контент, стежать за експертами та знаходять нові продукти.</p><div class="grid g4" id="whyg"><article class="card" tabindex="0"><h3>Тематичні канали</h3><p>Реклама там, де вже зібралась ваша цільова аудиторія.</p></article><article class="card" tabindex="0"><h3>Прямий перехід</h3><p>Читач одразу потрапляє до вашого продукту чи пропозиції.</p></article><article class="card" tabindex="0"><h3>Тести підходів</h3><p>Перевіряємо різні офери, тексти й формати розміщень.</p></article><article class="card" tabindex="0"><h3>Аналітика</h3><p>Дивимось на результати розміщень і оптимізуємо наступні.</p></article></div></div></section>
+<section id="serv" style="background:var(--bg2)"><div class="wrap r"><h2 data-i="st">МИ БЕРЕМО РЕКЛАМУ НА СЕБЕ. ВИ ЗАЙМАЄТЕСЯ <em>БІЗНЕСОМ</em></h2><p class="sub"></p><div class="bento" id="servg"><article class="card" tabindex="0"><span class="n">01</span><h3>Telegram-посіви</h3><p>Підбираємо тематичні канали, організовуємо розміщення та залучаємо зацікавлену аудиторію.</p></article><article class="card" tabindex="0"><span class="n">02</span><h3>Рекламна стратегія</h3><p>Аналізуємо продукт, конкурентів та аудиторію й визначаємо оптимальний підхід до просування.</p></article><article class="card" tabindex="0"><span class="n">03</span><h3>Рекламні креативи</h3><p>Створюємо продаючі тексти, офери та візуальні матеріали для рекламних публікацій.</p></article><article class="card" tabindex="0"><span class="n">04</span><h3>Аналітика та оптимізація</h3><p>Аналізуємо результати, тестуємо гіпотези та коригуємо розміщення.</p></article><article class="card" tabindex="0"><span class="n">05</span><h3>Повний супровід</h3><p>Беремо на себе перемовини з адмінами, узгодження публікацій, контроль виходу реклами та звітність.</p></article></div></div></section>
+<section id="who"><div class="wrap r who"><h2 data-i="ft">ВАШ БІЗНЕС. НАША СТРАТЕГІЯ <em>ЗАЛУЧЕННЯ</em> КЛІЄНТІВ</h2><p class="sub" data-i="fs">Наведіть на напрям, щоб побачити можливий підхід. Результати залежать від ніші, продукту та бюджету.</p><div class="grid g4" id="whog"><article class="card" tabindex="0"><h3>Онлайн-школи та освітні проєкти</h3><p>Тестуємо канали з освітньою та експертною аудиторією.</p></article><article class="card" tabindex="0"><h3>Криптовалютні та фінансові проєкти</h3><p>Працюємо з тематичними каналами з урахуванням вимог до реклами.</p></article><article class="card" tabindex="0"><h3>Експерти, блогери та особисті бренди</h3><p>Ростимо впізнаваність і базу підписників через профільні канали.</p></article><article class="card" tabindex="0"><h3>Інтернет-магазини</h3><p>Підбираємо канали під товар і формуємо офер для покупців.</p></article><article class="card" tabindex="0"><h3>Сфера послуг та локальний бізнес</h3><p>Шукаємо канали з потрібною географією та аудиторією.</p></article><article class="card" tabindex="0"><h3>IT-продукти та онлайн-сервіси</h3><p>Тестуємо різні сегменти й повідомлення для залучення користувачів.</p></article></div></div></section>
+<section id="proc" style="background:var(--bg2)"><div class="wrap r"><h2 data-i="pt">ЯК МИ <em>ПРАЦЮЄМО</em></h2><p class="sub"></p><div class="tl" id="tl"><div class="fill" id="fill"></div><div class="st"><b>01</b><h3>Знайомство з проєктом</h3><p>Вивчаємо бізнес, продукт, завдання та бажані результати.</p></div><div class="st"><b>02</b><h3>Аналіз та стратегія</h3><p>Досліджуємо нішу, підбираємо рекламні канали та формуємо план.</p></div><div class="st"><b>03</b><h3>Підготовка реклами</h3><p>Створюємо рекламні повідомлення та узгоджуємо матеріали.</p></div><div class="st"><b>04</b><h3>Запуск розміщень</h3><p>Організовуємо публікації та контролюємо рекламну кампанію.</p></div><div class="st"><b>05</b><h3>Аналіз та масштабування</h3><p>Оцінюємо результати та визначаємо подальші дії.</p></div></div></div></section>
+<section class="light meet" id="meet"><div class="wrap r"><div><h2 data-i="mt">ПОКАЖЕМО РЕЗУЛЬТАТИ НА <em>ОСОБИСТІЙ</em> ЗУСТРІЧІ</h2><p class="sub" data-i="md">На Zoom-консультації покажемо реальні рекламні кампанії, пояснимо наш підхід до просування й обговоримо стратегію саме для вашого бізнесу.</p><a class="btn tg" href="https://t.me/Dealer_ads" rel="noopener" target="_blank"><span data-i="mb">Записатися на консультацію</span><i>→</i></a></div>
+<div aria-hidden="true" class="zoom"><div class="row"><i></i><i></i><i></i></div><div class="tile"></div><div class="tile" style="height:60px"></div><div style="font-weight:800;color:var(--o2)">Zoom</div></div></div></section>
+<section id="calc"><div class="wrap r"><h2 data-i="ct">ДІЗНАЙТЕСЯ, ЯК TELEGRAM МОЖЕ ПРАЦЮВАТИ ДЛЯ <em>ВАШОГО БІЗНЕСУ</em></h2><p class="sub" data-i="cs">Оберіть параметри — ми підготуємо запит для менеджера. Це не прогноз і не гарантія результату.</p><div id="cg"><div class="lab">Ніша бізнесу</div><div class="lab">Мета просування</div><div class="lab">Орієнтовний бюджет</div></div>
+<div id="res"><div class="lab" data-i="cr">Ваш запит</div><ul id="rl"></ul><div class="cta"><a class="btn tg" href="https://t.me/Dealer_ads" id="rb" rel="noopener" target="_blank"><span data-i="cb">Отримати рекламну стратегію</span><i>→</i></a><button class="btn g" id="cp"></button></div></div></div></section>
+<section id="adv" style="background:var(--bg2)"><div class="wrap r adv"><h2 data-i="at">ЧОМУ БІЗНЕСИ ОБИРАЮТЬ <em>DEALER ADS</em></h2><p class="sub"></p><div class="grid g4" id="advg"><article class="card" tabindex="0"><div class="big">01</div><h3>Індивідуальний підхід</h3><p>Кожен проєкт — окрема стратегія.</p></article><article class="card" tabindex="0"><div class="big">02</div><h3>Канали під продукт</h3><p>Підбираємо майданчики під вашу пропозицію.</p></article><article class="card" tabindex="0"><div class="big">03</div><h3>Різні бюджети</h3><p>Працюємо з різними рівнями рекламних бюджетів.</p></article><article class="card" tabindex="0"><div class="big">04</div><h3>Рекламні матеріали</h3><p>Готуємо тексти й візуали для публікацій.</p></article><article class="card" tabindex="0"><div class="big">05</div><h3>Повна організація</h3><p>Беремо розміщення від пошуку до виходу.</p></article><article class="card" tabindex="0"><div class="big">06</div><h3>Прозорість</h3><p>Зрозуміла комунікація та звітність.</p></article></div></div></section>
+<section id="faq"><div class="wrap r"><h2 data-i="qt">ЧАСТІ <em>ЗАПИТАННЯ</em></h2><p class="sub"></p><div id="faqg" style="max-width:860px"><div class="q"><button aria-expanded="false">Який бюджет потрібен для запуску реклами?</button><div class="a"><div><p>Бюджет залежить від ніші, цілей і каналів. Назвіть свій орієнтир у Telegram — запропонуємо реалістичний план.</p></div></div></div><div class="q"><button aria-expanded="false">Чи підходить Telegram для мого бізнесу?</button><div class="a"><div><p>Часто так, але не завжди. Під час знайомства розберемо вашу нішу й чесно скажемо, чи є сенс тестувати Telegram.</p></div></div></div><div class="q"><button aria-expanded="false">Скільки часу займає підготовка?</button><div class="a"><div><p>Залежить від складності проєкту: потрібно вивчити продукт, підібрати канали та узгодити матеріали. Терміни назвемо після обговорення.</p></div></div></div><div class="q"><button aria-expanded="false">Чи потрібно мені самостійно шукати канали?</button><div class="a"><div><p>Ні. Підбір каналів, перемовини з адмінами та контроль публікацій ми беремо на себе.</p></div></div></div><div class="q"><button aria-expanded="false">Як я зможу побачити результати?</button><div class="a"><div><p>Ми надаємо звітність по розміщеннях, а приклади реальних кампаній показуємо на Zoom-консультації.</p></div></div></div><div class="q"><button aria-expanded="false">Чи можна почати з тестового бюджету?</button><div class="a"><div><p>Так, можна почати з тесту, щоб перевірити гіпотези, а потім вирішити, чи масштабувати.</p></div></div></div><div class="q"><button aria-expanded="false">Як відбувається оплата?</button><div class="a"><div><p>Умови та формат оплати узгоджуємо індивідуально перед стартом співпраці.</p></div></div></div></div></div></section>
+<section class="fin" id="fin"><div class="wrap r"><h2 data-i="xt">ПОКИ ВИ ЧЕКАЄТЕ КЛІЄНТІВ — ВОНИ МОЖУТЬ ОБИРАТИ КОНКУРЕНТІВ</h2><p data-i="xs">Обговорімо ваш проєкт та знайдемо можливості для залучення нових покупців через Telegram.</p><a class="btn tg" href="https://t.me/Dealer_ads" rel="noopener" target="_blank"><span data-i="xb">Обговорити співпрацю</span><i>→</i></a></div></section>
+<footer id="contact"><div class="wrap"><div class="ft"><div><a class="logo" href="#top">DEALER <b>ADS</b></a><p data-i="fd">Рекламна агенція з просування бізнесу через Telegram.</p></div>
+<div id="fn"><a href="#why">Про нас</a><a href="#serv">Послуги</a><a href="#proc">Як працюємо</a><a href="#meet">Консультація</a><a href="#contact">Контакти</a></div><div><strong data-i="fc">Контакти</strong><a href="https://t.me/Dealer_ads" rel="noopener" target="_blank">Telegram — @Dealer_ads</a>
+<div class="lang" style="display:inline-flex;margin-top:10px"><button class="on" data-l="uk">UA</button><button data-l="ru">RU</button></div></div></div>
+<details><summary data-i="pp">Політика конфіденційності</summary><p data-i="pd" style="max-width:640px">Сайт не збирає персональні дані: на ньому немає форм, а запит з калькулятора формується у вашому браузері. Після переходу в Telegram діють правила цього сервісу.</p></details>
+<div class="cp">© 2026 DEALER ADS. <span data-i="cr2">Усі права захищено.</span></div></div></footer>
+<script>
+var T={uk:{
+title:"DEALER ADS — реклама в Telegram для бізнесу",desc:"DEALER ADS — рекламна агенція з просування бізнесу через Telegram-канали. Обговоримо ваш проєкт.",
+nav:["Про нас","Послуги","Як працюємо","Консультація","Контакти"],cta:"Обговорити проєкт",
+h1:"ПЕРЕТВОРЮЄМО <em>TELEGRAM</em>-ТРАФІК НА РЕАЛЬНИХ <em>КЛІЄНТІВ</em>",
+hs:"DEALER ADS — рекламна агенція, яка допомагає бізнесам, експертам та онлайн-проєктам залучати нових покупців через ефективну рекламу в Telegram-каналах.",
+b1:"Залучити клієнтів",b2:"Як ми працюємо",ill:"Ілюстрація",
+wt:"ВАШІ МАЙБУТНІ КЛІЄНТИ ВЖЕ В <em>TELEGRAM</em>",ws:"Ми допомагаємо вашому бізнесу з’явитися там, де люди щодня читають контент, стежать за експертами та знаходять нові продукти.",
+why:[["Тематичні канали","Реклама там, де вже зібралась ваша цільова аудиторія."],["Прямий перехід","Читач одразу потрапляє до вашого продукту чи пропозиції."],["Тести підходів","Перевіряємо різні офери, тексти й формати розміщень."],["Аналітика","Дивимось на результати розміщень і оптимізуємо наступні."]],
+st:"МИ БЕРЕМО РЕКЛАМУ НА СЕБЕ. ВИ ЗАЙМАЄТЕСЯ <em>БІЗНЕСОМ</em>",
+serv:[["Telegram-посіви","Підбираємо тематичні канали, організовуємо розміщення та залучаємо зацікавлену аудиторію."],["Рекламна стратегія","Аналізуємо продукт, конкурентів та аудиторію й визначаємо оптимальний підхід до просування."],["Рекламні креативи","Створюємо продаючі тексти, офери та візуальні матеріали для рекламних публікацій."],["Аналітика та оптимізація","Аналізуємо результати, тестуємо гіпотези та коригуємо розміщення."],["Повний супровід","Беремо на себе перемовини з адмінами, узгодження публікацій, контроль виходу реклами та звітність."]],
+ft:"ВАШ БІЗНЕС. НАША СТРАТЕГІЯ <em>ЗАЛУЧЕННЯ</em> КЛІЄНТІВ",fs:"Наведіть на напрям, щоб побачити можливий підхід. Результати залежать від ніші, продукту та бюджету.",
+who:[["Онлайн-школи та освітні проєкти","Тестуємо канали з освітньою та експертною аудиторією."],["Криптовалютні та фінансові проєкти","Працюємо з тематичними каналами з урахуванням вимог до реклами."],["Експерти, блогери та особисті бренди","Ростимо впізнаваність і базу підписників через профільні канали."],["Інтернет-магазини","Підбираємо канали під товар і формуємо офер для покупців."],["Сфера послуг та локальний бізнес","Шукаємо канали з потрібною географією та аудиторією."],["IT-продукти та онлайн-сервіси","Тестуємо різні сегменти й повідомлення для залучення користувачів."]],
+pt:"ЯК МИ <em>ПРАЦЮЄМО</em>",
+proc:[["Знайомство з проєктом","Вивчаємо бізнес, продукт, завдання та бажані результати."],["Аналіз та стратегія","Досліджуємо нішу, підбираємо рекламні канали та формуємо план."],["Підготовка реклами","Створюємо рекламні повідомлення та узгоджуємо матеріали."],["Запуск розміщень","Організовуємо публікації та контролюємо рекламну кампанію."],["Аналіз та масштабування","Оцінюємо результати та визначаємо подальші дії."]],
+mt:"ПОКАЖЕМО РЕЗУЛЬТАТИ НА <em>ОСОБИСТІЙ</em> ЗУСТРІЧІ",md:"На Zoom-консультації покажемо реальні рекламні кампанії, пояснимо наш підхід до просування й обговоримо стратегію саме для вашого бізнесу.",mb:"Записатися на консультацію",
+ct:"ДІЗНАЙТЕСЯ, ЯК TELEGRAM МОЖЕ ПРАЦЮВАТИ ДЛЯ <em>ВАШОГО БІЗНЕСУ</em>",cs:"Оберіть параметри — ми підготуємо запит для менеджера. Це не прогноз і не гарантія результату.",
+cl:["Ніша бізнесу","Мета просування","Орієнтовний бюджет"],goal:["Продажі","Заявки","Підписники","Впізнаваність бренду"],
+cr:"Ваш запит",cb:"Отримати рекламну стратегію",cp:"Скопіювати запит",cd:"Скопійовано ✓",
+req:function(a,b,c){return "Вітаю! Хочу обговорити рекламу в Telegram. Ніша: "+a+". Мета: "+b+". Бюджет: "+c+"."},
+at:"ЧОМУ БІЗНЕСИ ОБИРАЮТЬ <em>DEALER ADS</em>",
+adv:[["Індивідуальний підхід","Кожен проєкт — окрема стратегія."],["Канали під продукт","Підбираємо майданчики під вашу пропозицію."],["Різні бюджети","Працюємо з різними рівнями рекламних бюджетів."],["Рекламні матеріали","Готуємо тексти й візуали для публікацій."],["Повна організація","Беремо розміщення від пошуку до виходу."],["Прозорість","Зрозуміла комунікація та звітність."]],
+qt:"ЧАСТІ <em>ЗАПИТАННЯ</em>",
+faq:[["Який бюджет потрібен для запуску реклами?","Бюджет залежить від ніші, цілей і каналів. Назвіть свій орієнтир у Telegram — запропонуємо реалістичний план."],["Чи підходить Telegram для мого бізнесу?","Часто так, але не завжди. Під час знайомства розберемо вашу нішу й чесно скажемо, чи є сенс тестувати Telegram."],["Скільки часу займає підготовка?","Залежить від складності проєкту: потрібно вивчити продукт, підібрати канали та узгодити матеріали. Терміни назвемо після обговорення."],["Чи потрібно мені самостійно шукати канали?","Ні. Підбір каналів, перемовини з адмінами та контроль публікацій ми беремо на себе."],["Як я зможу побачити результати?","Ми надаємо звітність по розміщеннях, а приклади реальних кампаній показуємо на Zoom-консультації."],["Чи можна почати з тестового бюджету?","Так, можна почати з тесту, щоб перевірити гіпотези, а потім вирішити, чи масштабувати."],["Як відбувається оплата?","Умови та формат оплати узгоджуємо індивідуально перед стартом співпраці."]],
+xt:"ПОКИ ВИ ЧЕКАЄТЕ КЛІЄНТІВ — ВОНИ МОЖУТЬ ОБИРАТИ КОНКУРЕНТІВ",xs:"Обговорімо ваш проєкт та знайдемо можливості для залучення нових покупців через Telegram.",xb:"Обговорити співпрацю",
+fd:"Рекламна агенція з просування бізнесу через Telegram.",fc:"Контакти",pp:"Політика конфіденційності",pd:"Сайт не збирає персональні дані: на ньому немає форм, а запит з калькулятора формується у вашому браузері. Після переходу в Telegram діють правила цього сервісу.",cr2:"Усі права захищено."},
+ru:{
+title:"DEALER ADS — реклама в Telegram для бизнеса",desc:"DEALER ADS — рекламное агентство по продвижению бизнеса через Telegram-каналы. Обсудим ваш проект.",
+nav:["О нас","Услуги","Как работаем","Консультация","Контакты"],cta:"Обсудить проект",
+h1:"ПРЕВРАЩАЕМ <em>TELEGRAM</em>-ТРАФИК В РЕАЛЬНЫХ <em>КЛИЕНТОВ</em>",
+hs:"DEALER ADS — рекламное агентство, которое помогает бизнесу, экспертам и онлайн-проектам привлекать новых покупателей через эффективную рекламу в Telegram-каналах.",
+b1:"Привлечь клиентов",b2:"Как мы работаем",ill:"Иллюстрация",
+wt:"ВАШИ БУДУЩИЕ КЛИЕНТЫ УЖЕ В <em>TELEGRAM</em>",ws:"Мы помогаем вашему бизнесу появиться там, где люди каждый день читают контент, следят за экспертами и находят новые продукты.",
+why:[["Тематические каналы","Реклама там, где уже собралась ваша целевая аудитория."],["Прямой переход","Читатель сразу попадает к вашему продукту или предложению."],["Тесты подходов","Проверяем разные офферы, тексты и форматы размещений."],["Аналитика","Смотрим на результаты размещений и оптимизируем следующие."]],
+st:"МЫ БЕРЁМ РЕКЛАМУ НА СЕБЯ. ВЫ ЗАНИМАЕТЕСЬ <em>БИЗНЕСОМ</em>",
+serv:[["Telegram-посевы","Подбираем тематические каналы, организуем размещения и привлекаем заинтересованную аудиторию."],["Рекламная стратегия","Анализируем продукт, конкурентов и аудиторию и определяем оптимальный подход к продвижению."],["Рекламные креативы","Создаём продающие тексты, офферы и визуальные материалы для рекламных публикаций."],["Аналитика и оптимизация","Анализируем результаты, тестируем гипотезы и корректируем размещения."],["Полное сопровождение","Берём на себя переговоры с администраторами, согласование публикаций, контроль выхода рекламы и отчётность."]],
+ft:"ВАШ БИЗНЕС. НАША СТРАТЕГИЯ <em>ПРИВЛЕЧЕНИЯ</em> КЛИЕНТОВ",fs:"Наведите на направление, чтобы увидеть возможный подход. Результаты зависят от ниши, продукта и бюджета.",
+who:[["Онлайн-школы и образовательные проекты","Тестируем каналы с образовательной и экспертной аудиторией."],["Криптовалютные и финансовые проекты","Работаем с тематическими каналами с учётом требований к рекламе."],["Эксперты, блогеры и личные бренды","Растим узнаваемость и базу подписчиков через профильные каналы."],["Интернет-магазины","Подбираем каналы под товар и формируем оффер для покупателей."],["Сфера услуг и локальный бизнес","Ищем каналы с нужной географией и аудиторией."],["IT-продукты и онлайн-сервисы","Тестируем разные сегменты и сообщения для привлечения пользователей."]],
+pt:"КАК МЫ <em>РАБОТАЕМ</em>",
+proc:[["Знакомство с проектом","Изучаем бизнес, продукт, задачи и желаемые результаты."],["Анализ и стратегия","Исследуем нишу, подбираем подходящие рекламные каналы и формируем план."],["Подготовка рекламы","Создаём рекламные сообщения и согласовываем материалы."],["Запуск размещений","Организуем публикации и контролируем рекламную кампанию."],["Анализ и масштабирование","Оцениваем результаты и определяем дальнейшие действия."]],
+mt:"ПОКАЖЕМ РЕЗУЛЬТАТЫ НА <em>ЛИЧНОЙ</em> ВСТРЕЧЕ",md:"На Zoom-консультации покажем реальные рекламные кампании, объясним наш подход к продвижению и обсудим стратегию именно для вашего бизнеса.",mb:"Записаться на консультацию",
+ct:"УЗНАЙТЕ, КАК TELEGRAM МОЖЕТ РАБОТАТЬ ДЛЯ <em>ВАШЕГО БИЗНЕСА</em>",cs:"Выберите параметры — мы подготовим запрос для менеджера. Это не прогноз и не гарантия результата.",
+cl:["Ниша бизнеса","Цель продвижения","Примерный бюджет"],goal:["Продажи","Заявки","Подписчики","Узнаваемость бренда"],
+cr:"Ваш запрос",cb:"Получить рекламную стратегию",cp:"Скопировать запрос",cd:"Скопировано ✓",
+req:function(a,b,c){return "Здравствуйте! Хочу обсудить рекламу в Telegram. Ниша: "+a+". Цель: "+b+". Бюджет: "+c+"."},
+at:"ПОЧЕМУ БИЗНЕС ВЫБИРАЕТ <em>DEALER ADS</em>",
+adv:[["Индивидуальный подход","Каждый проект — отдельная стратегия."],["Каналы под продукт","Подбираем площадки под ваше предложение."],["Разные бюджеты","Работаем с разными уровнями рекламных бюджетов."],["Рекламные материалы","Готовим тексты и визуалы для публикаций."],["Полная организация","Ведём размещение от поиска до выхода."],["Прозрачность","Понятная коммуникация и отчётность."]],
+qt:"ЧАСТЫЕ <em>ВОПРОСЫ</em>",
+faq:[["Какой бюджет нужен для запуска рекламы?","Бюджет зависит от ниши, целей и каналов. Назовите свой ориентир в Telegram — предложим реалистичный план."],["Подходит ли Telegram для моего бизнеса?","Часто да, но не всегда. При знакомстве разберём вашу нишу и честно скажем, есть ли смысл тестировать Telegram."],["Сколько времени занимает подготовка?","Зависит от сложности проекта: нужно изучить продукт, подобрать каналы и согласовать материалы. Сроки назовём после обсуждения."],["Нужно ли мне самому искать каналы?","Нет. Подбор каналов, переговоры с админами и контроль публикаций мы берём на себя."],["Как я смогу увидеть результаты?","Мы предоставляем отчётность по размещениям, а примеры реальных кампаний показываем на Zoom-консультации."],["Можно ли начать с тестового бюджета?","Да, можно начать с теста, чтобы проверить гипотезы, а затем решить, масштабировать ли."],["Как происходит оплата?","Условия и формат оплаты согласуем индивидуально перед стартом сотрудничества."]],
+xt:"ПОКА ВЫ ЖДЁТЕ КЛИЕНТОВ — ОНИ МОГУТ ВЫБИРАТЬ КОНКУРЕНТОВ",xs:"Обсудим ваш проект и найдём возможности привлечения новых покупателей через Telegram.",xb:"Обсудить сотрудничество",
+fd:"Рекламное агентство по продвижению бизнеса через Telegram.",fc:"Контакты",pp:"Политика конфиденциальности",pd:"Сайт не собирает персональные данные: на нём нет форм, а запрос из калькулятора формируется в вашем браузере. После перехода в Telegram действуют правила этого сервиса.",cr2:"Все права защищены."}};
+var $=function(s){return document.querySelector(s)},$$=function(s){return document.querySelectorAll(s)};
+var L="uk",S=[-1,-1,-1],BUD=["до $500","$500–1000","$1000–3000","$3000+"],ids=["why","serv","proc","meet","contact"];
+try{var sv=localStorage.getItem("lang");if(sv==="ru"||sv==="uk")L=sv}catch(e){}
+var VIS=['<div class="sc a"><i></i><i></i><i></i></div>','<div class="sc b"><b>t.me → ✔</b></div>','<div class="sc c"><i></i><i></i><i></i></div>','<div class="sc d"><i style="height:20px"></i><i style="height:34px"></i><i style="height:28px"></i><i style="height:48px"></i></div>'];
+function R(){var t=T[L];document.documentElement.lang=L;document.title=t.title;$('meta[name=description]').content=t.desc;
+$$("[data-i]").forEach(function(e){e.innerHTML=t[e.dataset.i]});
+$$(".lang button").forEach(function(b){b.classList.toggle("on",b.dataset.l===L)});
+var nl=t.nav.map(function(n,i){return '<a href="#'+ids[i]+'">'+n+'</a>'}).join("");
+$("#lk").innerHTML=nl;$("#fn").innerHTML=nl;
+$("#menu").innerHTML=nl+'<a class="btn tg" href="https://t.me/Dealer_ads" target="_blank" rel="noopener">'+t.cta+'<i>→</i></a>';
+var card=function(c,i,x,n){return '<article class="card" style="--i:'+i+'" tabindex="0">'+(x||"")+(n?'<span class="n">'+n+'</span>':"")+'<h3>'+c[0]+'</h3><p>'+c[1]+'</p></article>'};
+$("#whyg").innerHTML=t.why.map(function(c,i){return card(c,i,VIS[i])}).join("");
+$("#servg").innerHTML=t.serv.map(function(c,i){return card(c,i,"","0"+(i+1))}).join("");
+$("#whog").innerHTML=t.who.map(function(c,i){return card(c,i)}).join("");
+$("#advg").innerHTML=t.adv.map(function(c,i){return card(c,i,'<div class="big">0'+(i+1)+'</div>')}).join("");
+$("#tl").innerHTML='<div class="fill" id="fill"></div>'+t.proc.map(function(c,i){return '<div class="st" style="--i:'+i+'"><b>0'+(i+1)+'</b><h3>'+c[0]+'</h3><p>'+c[1]+'</p></div>'}).join("");
+$("#faqg").innerHTML=t.faq.map(function(c,i){return '<div class="q" style="--i:'+i+'"><button aria-expanded="false">'+c[0]+'</button><div class="a"><div><p>'+c[1]+'</p></div></div></div>'}).join("");
+var nich=t.who.map(function(w){return w[0]}),opts=[nich,t.goal,BUD];
+$("#cg").innerHTML=opts.map(function(o,g){return '<div class="lab">'+t.cl[g]+'</div><div class="chips">'+o.map(function(x,i){return '<button class="chip'+(S[g]===i?' on':'')+'" data-g="'+g+'" data-v="'+i+'">'+x+'</button>'}).join("")+'</div>'}).join("");
+$("#cp").textContent=t.cp;calc();scrollP()}
+function calc(){var t=T[L],ok=S.every(function(v){return v>-1});$("#res").classList.toggle("show",ok);if(!ok)return;
+var v=[T[L].who[S[0]][0],t.goal[S[1]],BUD[S[2]]];
+$("#rl").innerHTML=t.cl.map(function(l,i){return '<li><span>'+l+':</span> <b>'+v[i]+'</b></li>'}).join("");
+window.REQ=t.req(v[0],v[1],v[2])}
+document.addEventListener("click",function(e){var x=e.target.closest("button,a");if(!x)return;
+if(x.dataset.l){L=x.dataset.l;try{localStorage.setItem("lang",L)}catch(_){}R();return}
+if(x.classList.contains("chip")){S[+x.dataset.g]=+x.dataset.v;R();return}
+if(x.id==="cp"){var done=function(){x.textContent=T[L].cd;setTimeout(function(){x.textContent=T[L].cp},1800)};
+copyRequest().then(done,function(){window.prompt("Скопируйте запрос / Скопіюйте запит:",window.REQ)})return}
+if(x.closest(".q")&&x.tagName==="BUTTON"){var q=x.parentNode,o=q.classList.toggle("open");x.setAttribute("aria-expanded",o);return}
+if(x.closest("#menu")&&x.tagName==="A")menu(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")menu(false);if(e.key==="Enter"&&e.target.classList.contains("card"))e.target.classList.toggle("t")});
+function menu(o){$("#menu").setAttribute("aria-hidden",String(!o));$("#menu").classList.toggle("open",o);$("#bg").classList.toggle("x",o);$("#bg").setAttribute("aria-expanded",o);document.body.style.overflow=o?"hidden":""}
+$("#bg").onclick=function(){menu(!$("#menu").classList.contains("open"))};
+document.addEventListener("click",function(e){if($("#menu").classList.contains("open")&&!e.target.closest("#menu,#bg"))menu(false)});
+function scrollP(){$("#nav").classList.toggle("s",scrollY>20);var tl=$("#tl"),r=tl.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.6-r.top)/r.height));
+$("#fill").style.height=(p*100)+"%";$$(".st").forEach(function(s){var b=s.getBoundingClientRect();s.classList.toggle("on",b.top<innerHeight*.6)})}
+addEventListener("scroll",scrollP,{passive:true});
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08});$$(".r").forEach(function(e){io.observe(e)})}else{$$(".r").forEach(function(e){e.classList.add("in")})}
+var hero=$(".hero"),vis=$("#vis");
+if(!window.matchMedia||!matchMedia("(prefers-reduced-motion:reduce)").matches)hero.addEventListener("mousemove",function(e){vis.style.setProperty("--mx",(e.clientX/innerWidth-.5).toFixed(3));vis.style.setProperty("--my",(e.clientY/innerHeight-.5).toFixed(3))});
+function copyRequest(){if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(window.REQ);return new Promise(function(resolve,reject){var el=document.createElement("textarea");el.value=window.REQ;el.style.position="fixed";el.style.opacity="0";document.body.appendChild(el);el.focus();el.select();var ok=document.execCommand("copy");el.remove();ok?resolve():reject()})}
+$("#rb").addEventListener("click",function(){copyRequest().catch(function(){window.prompt("Скопируйте запрос / Скопіюйте запит:",window.REQ)})});
+R();
+</script>
+</body>
+</html>
